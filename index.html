@@ -1,74 +1,251 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pokémon Stock Radar — outil de veille e-commerce pour suivre prix et disponibilités de produits Pokémon TCG chez plusieurs marchands.">
-  <title>Pokémon Stock Radar</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pokémon Stock Radar — veille e-commerce dédiée au Pokémon TCG : suivi multi-boutiques, disponibilité, prix et alertes.">
+  <meta name="theme-color" content="#07111f">
+  <title>Pokémon Stock Radar — Veille e-commerce Pokémon TCG</title>
+  <link rel="icon" href="favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Projet indépendant de veille e-commerce</p>
-      <h1>Pokémon Stock Radar</h1>
-      <p class="lead">
-        Un outil de suivi des prix et disponibilités de produits Pokémon TCG
-        chez plusieurs marchands, avec alertes lorsqu'un produit ciblé devient disponible.
-      </p>
-      <a class="button" href="#fonctionnement">Découvrir le projet</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Pokémon Stock Radar">
+        <img src="logo.png" alt="Logo Pokémon Stock Radar">
+        <span>
+          <strong>Pokémon Stock Radar</strong>
+          <small>Veille e-commerce Pokémon TCG</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#features">Fonctionnalités</a>
+        <a href="#workflow">Fonctionnement</a>
+        <a href="#scope">Périmètre</a>
+        <a href="#about">À propos</a>
+      </nav>
     </div>
   </header>
 
-  <main>
-    <section class="section" id="fonctionnement">
-      <div class="wrap">
-        <h2>Fonctionnement</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Veille produits</h3>
-            <p>Le radar suit des références Pokémon TCG sélectionnées auprès de plusieurs boutiques en ligne.</p>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow glow-a"></div>
+      <div class="hero-glow glow-b"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Projet indépendant • France</span>
+          <h1>Surveiller les stocks Pokémon TCG, sans perdre le fil.</h1>
+          <p class="lead">
+            Pokémon Stock Radar centralise la veille de plusieurs marchands pour suivre
+            les disponibilités, les variations de prix et les nouvelles références
+            Pokémon TCG dans une interface unique.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#features">Découvrir le projet</a>
+            <a class="btn btn-ghost" href="#about">Présentation partenaire</a>
+          </div>
+
+          <div class="chips">
+            <span>Multi-boutiques</span>
+            <span>Prix</span>
+            <span>Disponibilité</span>
+            <span>Alertes</span>
+            <span>Pokémon TCG</span>
+          </div>
+        </div>
+
+        <aside class="radar-card" aria-label="Aperçu fonctionnel">
+          <div class="window-bar">
+            <span></span><span></span><span></span>
+            <b>PSR / Retail Monitor</b>
+          </div>
+
+          <div class="radar-status">
+            <div>
+              <span class="label">État du radar</span>
+              <strong><i class="pulse"></i> Surveillance active</strong>
+            </div>
+            <span class="status-pill">LIVE</span>
+          </div>
+
+          <div class="metrics">
+            <article>
+              <span>Veille</span>
+              <strong>Multi-boutiques</strong>
+            </article>
+            <article>
+              <span>Données</span>
+              <strong>Prix & stock</strong>
+            </article>
+            <article>
+              <span>Cible</span>
+              <strong>Pokémon TCG</strong>
+            </article>
+            <article>
+              <span>Sortie</span>
+              <strong>Alertes rapides</strong>
+            </article>
+          </div>
+
+          <div class="signal">
+            <div class="signal-head">
+              <span>Exemple de signal</span>
+              <span class="signal-good">Disponible</span>
+            </div>
+            <strong>Coffret / Bundle / ETB ciblé</strong>
+            <p>Une variation pertinente peut déclencher une alerte et une redirection vers la fiche marchand.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div><strong>Veille spécialisée</strong><span>Pokémon TCG</span></div>
+        <div><strong>Approche structurée</strong><span>Prix • stock • références</span></div>
+        <div><strong>Redirection marchand</strong><span>Fiches produits officielles</span></div>
+        <div><strong>Projet en développement</strong><span>Amélioration continue</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Fonctionnalités</span>
+          <h2>Une veille pensée pour les drops et les retours en stock.</h2>
+          <p>
+            Le projet vise à réduire la surveillance manuelle et à centraliser les signaux utiles
+            sur un marché où la disponibilité peut évoluer rapidement.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="icon">01</div>
+            <h3>Surveillance multi-boutiques</h3>
+            <p>Regroupement de plusieurs enseignes e-commerce dans un même système de veille.</p>
           </article>
-          <article class="card">
-            <h3>Prix et disponibilité</h3>
-            <p>Les informations disponibles sont normalisées afin de détecter les changements de prix et les retours en stock.</p>
+          <article class="feature">
+            <div class="icon">02</div>
+            <h3>Suivi des disponibilités</h3>
+            <p>Détection des changements d'état produit afin de repérer plus vite les retours en stock.</p>
           </article>
-          <article class="card">
+          <article class="feature">
+            <div class="icon">03</div>
+            <h3>Observation des prix</h3>
+            <p>Normalisation des informations tarifaires lorsqu'elles sont disponibles auprès du marchand.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">04</div>
+            <h3>Références ciblées</h3>
+            <p>Boosters, bundles, ETB, coffrets, portfolios et autres formats Pokémon TCG pertinents.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">05</div>
             <h3>Alertes</h3>
-            <p>Lorsqu'un changement pertinent est détecté, une alerte peut être envoyée afin de permettre une consultation rapide de la fiche du marchand.</p>
+            <p>Remontée rapide des changements importants afin de consulter immédiatement la fiche concernée.</p>
+          </article>
+          <article class="feature">
+            <div class="icon">06</div>
+            <h3>Liens marchands</h3>
+            <p>Redirection vers les pages produits officielles, avec possibilité d'utiliser des liens partenaires.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section alt">
-      <div class="wrap">
-        <h2>Produits suivis</h2>
-        <p>Le projet est principalement orienté vers les produits scellés Pokémon TCG : boosters, tripacks, bundles, coffrets, Elite Trainer Boxes et autres produits similaires.</p>
-        <p>Les données affichées ou transmises par le radar restent celles des marchands concernés au moment de leur collecte. Les prix et disponibilités peuvent évoluer à tout moment.</p>
+    <section class="section section-dark" id="workflow">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Fonctionnement</span>
+          <h2>Du produit ciblé à l'alerte utile.</h2>
+        </div>
+
+        <div class="timeline">
+          <article>
+            <span>01</span>
+            <div><h3>Sélection</h3><p>Identification des extensions, formats et références à surveiller.</p></div>
+          </article>
+          <article>
+            <span>02</span>
+            <div><h3>Collecte</h3><p>Lecture des informations disponibles via les sources adaptées à chaque marchand.</p></div>
+          </article>
+          <article>
+            <span>03</span>
+            <div><h3>Normalisation</h3><p>Uniformisation des titres, prix, disponibilités et références utiles.</p></div>
+          </article>
+          <article>
+            <span>04</span>
+            <div><h3>Comparaison</h3><p>Détection des écarts entre l'état précédent et l'état courant.</p></div>
+          </article>
+          <article>
+            <span>05</span>
+            <div><h3>Alerte</h3><p>Transmission du signal lorsqu'un changement pertinent est détecté.</p></div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="wrap">
-        <h2>Indépendance et transparence</h2>
-        <p>Pokémon Stock Radar est un projet indépendant et n'est ni édité, ni sponsorisé, ni approuvé par The Pokémon Company, Nintendo, Game Freak ou les marchands suivis.</p>
-        <p>Certains liens vers des marchands peuvent devenir des liens d'affiliation. Lorsqu'un lien affilié est utilisé, une commission peut éventuellement être versée sans surcoût pour l'utilisateur.</p>
+    <section class="section" id="scope">
+      <div class="container scope-grid">
+        <div>
+          <span class="eyebrow">Périmètre</span>
+          <h2>Un outil spécialisé, pas un comparateur généraliste.</h2>
+          <p class="copy">
+            Pokémon Stock Radar se concentre sur les produits Pokémon TCG recherchés :
+            sorties récentes, extensions à forte demande, produits scellés et références
+            présentant un intérêt particulier pour la communauté.
+          </p>
+        </div>
+
+        <div class="scope-panel">
+          <div><span>Formats</span><strong>Boosters • Bundles • ETB • Coffrets</strong></div>
+          <div><span>Zone principale</span><strong>France</strong></div>
+          <div><span>Usage</span><strong>Veille e-commerce & redirection</strong></div>
+          <div><span>Statut</span><strong>Projet indépendant en développement</strong></div>
+        </div>
       </div>
     </section>
 
-    <section class="section alt">
-      <div class="wrap">
-        <h2>État du projet</h2>
-        <p>Le service est actuellement en développement. L'objectif est de centraliser une veille e-commerce spécialisée Pokémon TCG et de faciliter l'accès aux fiches produits originales des marchands.</p>
+    <section class="section partner" id="about">
+      <div class="container partner-box">
+        <div>
+          <span class="eyebrow">À propos / partenaires</span>
+          <h2>Une vitrine publique claire pour présenter le projet.</h2>
+          <p>
+            Pokémon Stock Radar est un projet indépendant de veille e-commerce spécialisé
+            Pokémon TCG. Cette page sert de support public de présentation pour les partenaires,
+            plateformes d'affiliation et marchands.
+          </p>
+          <p>
+            Certains liens marchands peuvent être affiliés. Une éventuelle commission peut alors
+            être versée sans surcoût pour l'utilisateur.
+          </p>
+        </div>
+
+        <div class="partner-card">
+          <img src="logo.png" alt="Pokémon Stock Radar">
+          <strong>Pokémon Stock Radar</strong>
+          <span>Projet indépendant • France</span>
+          <a href="mailto:qu.hourde@gmail.com">qu.hourde@gmail.com</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap footer-inner">
-      <span>Pokémon Stock Radar</span>
-      <span>Projet indépendant — 2026</span>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <strong>Pokémon Stock Radar</strong>
+        <p>Veille e-commerce spécialisée Pokémon TCG.</p>
+      </div>
+      <p>
+        Projet indépendant, non affilié à The Pokémon Company, Nintendo ou Game Freak.
+      </p>
     </div>
   </footer>
 </body>
