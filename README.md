@@ -105,6 +105,12 @@ Ne doivent notamment jamais y être ajoutés :
 - identifiants ou mots de passe ;
 - chemins locaux ou informations d'infrastructure inutiles à la vitrine.
 
+## Contact
+
+Pour toute question liée au projet, partenariat ou échange professionnel :
+
+**pokemonstockradar@gmail.com**
+
 ## Partenariats et affiliation
 
 La page peut servir de support de présentation pour des marchands, partenaires ou plateformes d'affiliation.
